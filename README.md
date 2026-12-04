@@ -1,5 +1,7 @@
 # Torchcast Decision 27B
 
+Torchcast retired Decision 27B effective 4 December 2026. The release files remain available for historical reference.
+
 Serving and evaluation code for **Torchcast Decision 27B**, a typed-decision model developed by **Torchcast AI**,
 fine-tuned from [StartLux-Decision-27B](https://huggingface.co/startlux-models/StartLux-Decision-27B) (itself based on
 Qwen3.8-27B). It returns a probability for every option of choice, yes/no (`noul`) and ordinal score questions about a
